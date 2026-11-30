@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+
+:root { font-family: 'DM Sans', sans-serif; color: #edf2f7; background: #0d1422; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; }
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+.navbar { height: 72px; padding: 0 max(6%, calc((100% - 1120px)/2)); display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #263247; background: #111b2b; }
+.logo { font: 800 1.35rem 'Manrope', sans-serif; color: #fff; }
+.nav-caption { color: #9eacc0; font-size: .9rem; }
+.container { width: min(1120px, 88%); margin: 0 auto; flex: 1; }
+.hero { text-align: center; padding: 76px 0 54px; }
+.eyebrow { color: #8b9bb4; letter-spacing: .16em; font-size: .75rem; font-weight: 700; text-transform: uppercase; }
+.hero h1 { max-width: 720px; margin: 14px auto; font: 800 clamp(2.2rem, 6vw, 4rem) 'Manrope', sans-serif; line-height: 1.12; }
+.hero-text { color: #aab7ca; margin: 16px auto 28px; max-width: 580px; line-height: 1.7; }
+.search-form { display: flex; max-width: 620px; margin: 0 auto; padding: 6px; border: 1px solid #34445d; border-radius: 12px; background: #172338; }
+.search-form input { min-width: 0; flex: 1; border: 0; outline: 0; padding: 13px 14px; color: white; background: transparent; }
+.search-form button { border: 0; border-radius: 8px; padding: 0 24px; color: #101827; background: #9de3c0; font-weight: 700; cursor: pointer; }
+.search-form button:disabled { opacity: .65; cursor: wait; }
+.message { text-align: center; color: #aab7ca; padding: 24px; }
+.error { color: #ff9a9a; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; margin: 18px 0; }
+.section-heading h2 { font: 700 1.5rem 'Manrope', sans-serif; }
+.section-heading span { color: #9eacc0; font-size: .9rem; }
+.movie-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; padding-bottom: 60px; }
+.movie-card { overflow: hidden; border: 1px solid #26364d; border-radius: 14px; background: #141f31; transition: transform .2s, border-color .2s; }
+.movie-card:hover { transform: translateY(-4px); border-color: #789caa; }
+.poster-link { display: block; height: 310px; background: #202d41; }
+.poster-link img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.no-poster { height: 100%; display: grid; place-items: center; color: #9eacc0; }
+.movie-info { padding: 15px; }
+.movie-info h2 { margin: 0 0 7px; font-size: 1rem; line-height: 1.4; }
+.movie-info p { color: #9eacc0; text-transform: capitalize; font-size: .85rem; }
+.details-link, .back-link { display: inline-block; color: #9de3c0; font-weight: 700; font-size: .9rem; margin-top: 8px; }
+.details-page { padding: 38px 0 70px; }
+.back-link { margin: 0 0 26px; }
+.details-layout { display: grid; grid-template-columns: 280px 1fr; gap: 38px; align-items: start; }
+.details-poster { width: 100%; border-radius: 14px; }
+.details-layout h1 { font: 800 clamp(2rem, 4vw, 3.2rem) 'Manrope', sans-serif; margin: 10px 0; }
+.details-layout p { color: #b4c0d1; line-height: 1.7; }
+.details-layout strong { color: #f3f6fa; }
+.rating { color: #9de3c0 !important; font-weight: 700; }
+.plot { max-width: 700px; }
+footer { text-align: center; color: #7f8da3; border-top: 1px solid #263247; padding: 22px; font-size: .85rem; }
+@media (max-width: 900px) { .movie-grid { grid-template-columns: repeat(3, 1fr); } .poster-link { height: 280px; } }
+@media (max-width: 650px) { .navbar { padding: 0 6%; } .nav-caption { display: none; } .hero { padding: 56px 0 38px; } .movie-grid { grid-template-columns: repeat(2, 1fr); gap: 13px; } .poster-link { height: 240px; } .details-layout { grid-template-columns: 1fr; } .details-poster { max-width: 240px; } .search-form button { padding: 0 16px; } }
+@media (max-width: 390px) { .movie-grid { grid-template-columns: 1fr; } .poster-link { height: 360px; } }
