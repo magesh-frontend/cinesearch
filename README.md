@@ -53,3 +53,5 @@ src/
   main.jsx
   styles.css
 ```
+🌐 Live Demo
+   https://cinesearch-theta.vercel.app/
