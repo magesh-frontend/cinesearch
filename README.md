@@ -2,6 +2,11 @@
 
 A beginner-friendly movie search app built with React. Search for movies and series, view posters, and open a page with more details.
 
+## Live Demo
+
+Try the application here: 
+  https://cinesearch-movie-app-zo85.vercel.app
+
 ## Features
 - Search movies and series by title
 - View movie posters and release years
