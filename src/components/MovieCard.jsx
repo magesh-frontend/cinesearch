@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { Link } from 'react-router-dom';
 
 export default function MovieCard({ movie }) {
@@ -13,11 +13,17 @@ export default function MovieCard({ movie }) {
           <div className="no-poster">No poster available</div>
         )}
       </Link>
+
       <div className="movie-info">
         <h2>{movie.Title}</h2>
-        <p>{movie.Year} · {movie.Type}</p>
-        <Link className="details-link" to={`/movie/${movie.imdbID}`}>
-          View details →
+
+        <p>{movie.Year} | {movie.Type}</p>
+
+        <Link
+          className="details-link"
+          to={`/movie/${movie.imdbID}`}
+        >
+          View Details
         </Link>
       </div>
     </article>
